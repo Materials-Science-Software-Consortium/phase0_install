@@ -8,6 +8,9 @@
 
 ## ダウンロード
 
+[!CAUTION]
+ダウンロードページが停止しています。新たに用意でき次第、告知します。
+
 [ダウンロードページ](https://azuma.nims.go.jp/cms1/downloads/software)から
 
 - phase0_2025.tar.gz
